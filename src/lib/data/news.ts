@@ -19,6 +19,34 @@ const anilImg = (name: string, alt: string) => ({
 
 export const events: NewsEvent[] = [
   {
+    date: "2026-12-08",
+    title: "No single score can judge an AI evidence summary",
+    detail:
+      "A new preprint, led by Radhika Agrawal with Sadiq Jaffer, Alec Christie and colleagues across the Conservation Evidence team, tested four frontier AI models summarising evidence for 520 real practitioner questions. Each model excelled on a different measure, and the model with the most accurate citations also searched the shallowest and missed the most relevant evidence. The team argues that coverage, attribution and faithfulness must all be measured together, or AI risks derailing evidence synthesis rather than speeding it up.",
+    kind: "paper",
+    url: "https://doi.org/10.21203/rs.3.rs-11873002/v1",
+    picture: {
+      src: "/images/news/llm-metrics.640.webp",
+      srcset:
+        "/images/news/llm-metrics.320.webp 320w, /images/news/llm-metrics.640.webp 640w",
+      alt: "Chart showing four AI models ranking differently across relevance, coverage, attribution and faithfulness measures"
+    }
+  },
+  {
+    date: "2026-11-29",
+    title: "A new tool helps experts decide what counts as evidence",
+    detail:
+      "Synthesaurus, a tool that supports the human judgement calls at the heart of a systematic review, such as which studies to include and how to weigh their risk of bias, gained a working interface this month. The team tested it by recreating one of Conservation Evidence's own synopses from scratch, screening around 150,000 candidate papers. It joins the pipeline's other tools for gathering and structuring the literature, completing a route from a scientific publication to a screened, traceable study.",
+    kind: "milestone",
+    url: sam("notes.html#2026-11-29-week-notes-27112026"),
+    picture: {
+      src: "/images/news/synthesaurus.640.webp",
+      srcset:
+        "/images/news/synthesaurus.320.webp 320w, /images/news/synthesaurus.640.webp 640w",
+      alt: "The Synthesaurus review checklist, tracking inclusion criteria, risk-of-bias method and extraction plan"
+    }
+  },
+  {
     date: "2026-11-15",
     title: "Turning PDFs back into usable evidence",
     detail:

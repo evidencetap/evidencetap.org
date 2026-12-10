@@ -2,8 +2,8 @@ import { describe, it, expect } from "vitest";
 import { papers, doiUrl } from "./papers";
 
 describe("papers", () => {
-  it("has the key 5", () => {
-    expect(papers).toHaveLength(5);
+  it("has the key papers", () => {
+    expect(papers).toHaveLength(6);
   });
 
   it("every paper has the required fields", () => {
@@ -27,8 +27,14 @@ describe("papers", () => {
     }
   });
 
-  it("starts with the flagship Living Evidence Databases paper", () => {
-    expect(papers[0].title).toMatch(/Living Evidence Databases/);
+  it("includes the flagship Living Evidence Databases paper", () => {
+    expect(papers.some((p) => /Living Evidence Databases/.test(p.title))).toBe(
+      true
+    );
+  });
+
+  it("starts with the newest paper", () => {
+    expect(papers[0].title).toMatch(/Single metrics mislead/);
   });
 
   it("builds a resolvable DOI url", () => {

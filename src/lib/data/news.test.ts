@@ -10,7 +10,8 @@ const TEAM_HOSTS = [
   "aiforgood.itu.int",
   "linkedin.com",
   "committees.parliament.uk",
-  "evex.ac.uk"
+  "evex.ac.uk",
+  "doi.org"
 ];
 
 describe("news events", () => {

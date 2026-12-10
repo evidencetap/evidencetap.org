@@ -16,6 +16,30 @@ export function paperThumb(slug: string) {
 
 export const papers: Paper[] = [
   {
+    title:
+      "Single metrics mislead when evaluating Large Language Models for evidence synthesis and decision-support",
+    authors: [
+      "Radhika Agrawal",
+      "Sadiq Jaffer",
+      "Sam Reynolds",
+      "Vanessa Cutts",
+      "Lynn Dicks",
+      "Anil Madhavapeddy",
+      "Rebecca Smith",
+      "William Sutherland",
+      "Nigel Taylor",
+      "Ann Thornton",
+      "Alec Christie"
+    ],
+    venue: "Research Square",
+    year: 2026,
+    month: 11,
+    doi: "10.21203/rs.3.rs-11873002/v1",
+    summary:
+      "Four frontier LLMs were tasked with summarising conservation evidence for 520 practitioner questions. No single metric identifies the most trustworthy model: coverage, attribution and faithfulness must be measured together, or AI could derail evidence synthesis rather than speed it up.",
+    thumb: "2026-etap-llm-metrics"
+  },
+  {
     title: "AI-assisted Living Evidence Databases for Conservation Science",
     authors: [
       "Sadiq Jaffer",
